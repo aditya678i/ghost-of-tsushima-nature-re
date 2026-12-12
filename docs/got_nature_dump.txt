@@ -1,0 +1,1722 @@
+
+==================== 1_GRASS_REEDS (clean=91) ====================
+    not all freed!
+  CGrassParameters
+  Countryside_grassland
+  Dec_reeds
+  DogInGrass
+  ENTER_STEALTH_GRASS_SOUND
+  EXIT_STEALTH_GRASS_SOUND
+  ExitStealthGrassAwareDec
+  ExitStealthGrassConcealDt
+  ExitStealthGrassDetectionDec
+  GRASSK
+  GRASS_DEPTH
+  GRASS_KIND
+  GRASS_PARAMETERS
+  GRASS_PARAMETERS_DATA
+  Grass
+  Grass Height
+  Grass Indirect Args
+  Grass Type
+  GrassStealthAssassination
+  Grass_Green
+  Grass_Pampas_Deprecated
+  Grass_RedFlower
+  Grass_YellowBrown
+  HiddenGrass
+  HuntRallyGrassHero
+  HuntRallyGrassWary
+  INCLUDE_GRASS_IN_SHADOW_MAP
+  IN_GRASS_SOUND
+  IS_IN_STEALTH_GRASS
+  IS_STEALTH_GRASS
+  In between TerrainGrassSpecFadeStart and TerrainGrassSpecFadeEnd, the specular value is interpolated.
+  Izu_pampas
+  Kam_dry_grass
+  Kam_pampas
+  LookInGrass
+  Multiplier for the specularity of grassy terrain when it is far from the camera.
+  Multiplier for the specularity of grassy terrain when it is near to the camera.
+  NOT_STEALTH_GRASS
+  Pampas
+  PsysGrassDisplacement
+  SBehaviorTreeData
+  SGrassParametersData
+  STEALTH_GRASS
+  StealthGrass
+  StealthGrassResource
+  TERRAIN_GRASS_SPEC_FADE_END
+  TERRAIN_GRASS_SPEC_FADE_START
+  TERRAIN_GRASS_SPEC_FAR_VALUE
+  TERRAIN_GRASS_SPEC_NEAR_VALUE
+  TerrainGrassSpecFadeEnd
+  TerrainGrassSpecFadeStart
+  TerrainGrassSpecFarValue
+  TerrainGrassSpecNearValue
+  Test_Grass_13
+  Test_Grass_14
+  Test_Grass_15
+  Test_Grass_16
+  Test_Grass_17
+  Test_Grass_18
+  Test_Grass_19
+  Test_Grass_20
+  Test_Grass_21
+  Test_Grass_22
+  Test_Grass_23
+  Test_Grass_24
+  Test_Grass_25
+  Test_Grass_26
+  Test_Grass_27
+  Test_Grass_28
+  Test_Grass_29
+  Test_Grass_30
+  Test_Grass_31
+  Test_Grass_32
+  Test_Grass_33
+  Test_Grass_34
+  The distance at which the multiplier for specularity of grassy terrain becomes TerrainGrassSpecFarValue.
+  The distance at which the multiplier for specularity of grassy terrain becomes TerrainGrassSpecNearValue.
+  The distance at which this takes full effect is set with TerrainGrassSpecFadeEnd.
+  The distance at which this value starts to fall off is set with TerrainGrassSpecFadeStart.
+  This can be set below 1.0 as an artistic effect to create the illusion of shadow under nearby grass.
+  This distance will be scaled by LODAdjust so that it can match the distance at which grass is drawn.
+  This helps maintain a grassy appearance when grass geometry is not drawn due to LOD.
+  Toy_pampas
+  freed   
+  grass
+  grass_unknown
+  not all freed
+  posGrass_uHeight
+  sWidth_gTilt_gBend_grassk
+  trying to free an already freed arena block: %p, size %zu
+
+==================== 2_WIND_SWAY (clean=300) ====================
+   (windows error %d: %s)
+  .?AVGamepadWindowsInput@Input@nx@@
+  .?AVINxGameWindow@nx@@
+  .?AVNxGameWindowImpl@nx@@
+  /2005/WindowsSettings">True/PM</dpiAware></windowsSettings></application><ms_compatibility:compatibility xmlns:ms_compatibility="urn:schemas-microsoft-com:compatibility.v1" xmlns="urn:schemas-microsoft-com:compatibility.v1"><ms_compatibility:application xmlns:ms_compatibility="urn:schemas-microsoft-com:compatibility.v1"><ms_compatibility:supportedO
+  <assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3"><dependency><dependentAssembly><assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" language="*"></assemblyIdentity></dependentAssemb
+  ?GetWindowsDevice@AK@@YA_NJAEAKPEAPEAUIMMDevice@@W4AkAudioDeviceState@@@Z
+  ?GetWindowsDeviceCount@AK@@YAKW4AkAudioDeviceState@@@Z
+  ?GetWindowsDeviceName@AK@@YAPEB_WJAEAKW4AkAudioDeviceState@@@Z
+  ALLOW_WIND_HINT_WHILE_UNAVAILABLE
+  AdjustWindowRect
+  BRANCH_SWAY_ANGLE_MAXIMUM
+  BRANCH_SWAY_DISTANCE
+  BRANCH_SWAY_SPEED
+  BRANCH_SWAY_WAVINESS
+  Base speed of the wind direction
+  C:/dvs/p4/build/sw/devrel/libdev/NGX/core/rel_tot/source/api/nvsdk_ngx_lib_windows.cpp
+  C:\Users\bveldstra\Desktop\opus-1.4\silk\float\apply_sine_window_FLP.c
+  CFxDebugWind
+  CGadget::CWindupEffects
+  CLOTH_FLUTTER_AMPLITUDE_LIMITS
+  CLOTH_FLUTTER_FREQUENCY_LIMITS
+  CLOTH_FLUTTER_SCALE_LIMITS
+  CLOTH_FLUTTER_WINDSPEED_LIMITS
+  CLOTH_WIND_FACTOR
+  CLOTH_WIND_MULTIPLIER
+  CLOTH_WIND_VECTOR_LOCAL
+  CParticleWindSphere
+  CTreeWindPreset
+  CallWindowProcW
+  ClothWindFactor
+  CompleteWindCosmeticShrine
+  Could not initialize Windows.Gaming.Input
+  CreateWindowExW
+  Creating window...
+  DXGI_FORMAT %d does not equate to a Windows Imaging Component (WIC) format
+  DaggerWindup
+  DefWindowProcW
+  DestroyWindow
+  Direction the wind is blowing.
+  Disabling side-by-side stereoscopic 3d mode, we're running in windowed mode.
+  DismantleMeleeWind
+  DisplaySettings_WindowHeight
+  DisplaySettings_WindowLeft
+  DisplaySettings_WindowMaximized
+  DisplaySettings_WindowTop
+  DisplaySettings_WindowWidth
+  DrawIndexedInstanced(...)
+  ENTER_WINDOW
+  EXIT_WINDOW
+  EnableWindow
+  EnableWindowsGamingInput
+  EnterWindow
+  ExitWindow
+  FACE_WINDWARD
+  FPWINDK
+  FX_DEBUG_WIND
+  FaceWindDirXy
+  Failed to create launcher window. (error: "%s" code: 0x%08x)
+  Failed to create window. (error: "%s" code: 0x%08x)
+  Failed to open window.
+  Failed to register launcher window class. (error: "%s" code: 0x%08x)
+  Failed to register window class. (error: "%s" code: 0x%08x)
+  FlashWindowEx
+  GUST_AMPLITUDE
+  GUST_AMPLITUDE_HIGH_FREQ
+  GUST_DENSITY
+  GUST_MAP_ROTATION_HIGH_FREQ
+  GUST_MAP_SCALE
+  GUST_MAP_SCALE_HIGH_FREQ
+  GUST_MINIMUM_HIGH_FREQ
+  GUST_OFFSET_HIGH_FREQ_OVERRIDE
+  GUST_OFFSET_OVERRIDE
+  GUST_SCALE_AMOUNT_HIGH_FREQ
+  GUST_SCALE_RANGE_HIGH_FREQ
+  GUST_TIME_OVERRIDE
+  GUST_TRAVEL_SPEED
+  GUST_TRAVEL_SPEED_HIGH_FREQ
+  GUST_VARIANCE_RATE
+  GameWindow
+  GetActiveWindow
+  GetConsoleWindow
+  GetForegroundWindow
+  GetWindowLongPtrW
+  GetWindowLongW
+  GetWindowRect
+  GetWindowThreadProcessId
+  GuidingWind
+  GustAmplitude
+  GustAmplitudeHighFreq
+  GustDensity
+  GustMapRotationHighFreq
+  GustMapScale
+  GustMapScaleHighFreq
+  GustMinimumHighFreq
+  GustOffsetHighFreqOverride
+  GustOffsetOverride
+  GustScaleAmountHighFreq
+  GustScaleRangeHighFreq
+  GustTimeOverride
+  GustTravelSpeed
+  GustTravelSpeedHighFreq
+  GustVarianceRate
+  How quickly the gust map changes
+  How quickly the gusts move over the landscape, as a multiplier on WindSpeed
+  How quickly the high frequency gusts move over the landscape, as a multiplier on WindSpeed
+  IS_IN_ANIMATION_WINDOW
+  IS_IN_ANY_ANIMATION_WINDOW
+  IS_IN_GADGET_ANIMATION_WINDOW
+  IS_TARGET_IN_STANDOFF_WINDUP
+  Ignore future HS message with sequence number %u, buffering window %u - %u
+  In polycuts, used to override the initial placement of the high freq wind map.
+  In polycuts, used to override the initial placement of the wind map.
+  In polycuts, used to override the initial time in the wind map noise patterns.
+  In polycuts, used to override the initial time stamp used by wind.
+  KatanaKillWind
+  KurosawaWind
+  Legacy Windows (unsupported)
+  LookInWindow
+  MapWindMenuDown
+  MapWindMenuEnter
+  MapWindMenuExit
+  MapWindMenuUp
+  MeleeWind
+  MonitorFromWindow
+  Multiplier applied to wind on cloth.
+  PARTICLE_WIND_SPHERE
+  PARTICLE_WIND_SPHERE_DATA
+  PCDisplaySettings_WindowMode
+  PCDisplaySettings_WindowMode_Desc
+  PCDisplaySettings_Windowed
+  PCDisplaySettings_Windowed_uppercase
+  POP_ANIMATION_WINDOW
+  POP_GADGET_ANIMATION_WINDOW
+  PREDICT_ANIM_WINDOW_FIRST_OPEN
+  PREDICT_ANIM_WINDOW_LAST_CLOSED
+  PRESERVE_WINDOWS
+  PUSH_ANIMATION_WINDOW
+  PUSH_GADGET_ANIMATION_WINDOW
+  PWINDK
+  ParryWindow
+  ParryWindowMod
+  Particle DrawIndexIndirectArgs
+  Particle DrawIndirectArgs
+  PerfectDodgeWindowMod
+  PerfectParryWindowMod
+  REGISTER_WIND_HINT_PARAMETERS
+  RegisterWindowMessageW
+  RtlVirtualUnwind
+  SET_WINDUP_EFFECTS_POSITION
+  SParticleWindSphereData
+  STreeWindPresetData
+  SUBBRANCH_SWAY_ANGLE_MAXIMUM
+  SUBBRANCH_SWAY_DISTANCE
+  SUBBRANCH_SWAY_SPEED
+  SUBBRANCH_SWAY_WAVINESS
+  SWaypointData
+  SWaypointSiteData
+  SelectWindStance
+  SetActiveWindow
+  SetForegroundWindow
+  SetWindowLongPtrW
+  SetWindowPlacement
+  SetWindowPos
+  SetWindowTextA
+  SetWindowTextW
+  ShowWindow
+  ShowWindupEffects
+  StaggerSpearWithWindStance
+  Swapchain native backbuffer (windows) resolution: %dx%d
+  TREE_WIND_PRESET
+  TREE_WIND_PRESET_DATA
+  TRIGGER_WINDUP_EFFECTS
+  TRUNK_SWAY_DISTANCE
+  TRUNK_SWAY_SPEED
+  TRUNK_SWAY_WAVINESS
+  The Z component of the wind speed value. Only intended for specific effects in polycuts.
+  The amount to scale the high frequency gusts in the distance.
+  The frequency of gusts in the gust map
+  The maximum strength of the high frequency wind when gusting, as a multiplier on WindSpeed.
+  The maximum strength of the wind when gusting, as a multiplier on WindSpeed
+  The range overwhich the high frequency gusts increase to give a more noticable look at a distance.
+  The rotation in degrees to rotate the gust map.
+  The size of the gust map in centimeters
+  The size of the high frequency gust map
+  The user window height has been changed because it was outside of its valid range.
+  The user window width has been changed because it was outside of its valid range.
+  The window height has been changed because it was outside of its valid range.
+  The window rect has been changed to its default because it was deemed invisible.
+  The window width has been changed because it was outside of its valid range.
+  TreeWind
+  TreeWindBranch
+  TreeWindClampVertsToOcean
+  TreeWindHighFreq
+  TreeWindSubBranch
+  TreeWindTrunk
+  TreeWindUseOceanWaves
+  UNPRESERVE_WINDOWS
+  UNTRIGGER_WINDUP_EFFECTS
+  Unknown new Windows version, %d.%d (build %d.%d)
+  UpdateWindow
+  UserWindowHeight
+  UserWindowWidth
+  UsesDamageFromBackWindow
+  WIND_AXIS
+  WIND_DIRECTION
+  WIND_INNER_RADIUS
+  WIND_KIND
+  WIND_OUTER_RADIUS
+  WIND_SCALE
+  WIND_SCALE_HIGH_FREQ
+  WIND_SPEED
+  WIND_TIME_OVERRIDE
+  WIND_VECTOR
+  WIND_Z_VELOCITY
+  Wind
+  Wind Records CPU
+  Wind Records In
+  Wind Records Out
+  WindBoost
+  WindChimeIgnore
+  WindChimeStart
+  WindCosmeticShrine
+  WindDirection
+  WindHint
+  WindHintChanged
+  WindHintGust
+  WindKickBoost
+  WindKickKnockdown
+  WindMaster
+  WindPolearmBoost
+  WindPolearmReverse
+  WindSpeed
+  WindStance
+  WindStanceDirect
+  WindStanceHud
+  WindTimeOverride
+  WindZVelocity
+  Windicator
+  WindicatorChanged
+  Window close requested
+  Window created.
+  Window cursor x
+  Window cursor y
+  Window maximized? %s
+  Window mode: %s
+  Window occluded. Skipping present
+  Window position: x: %i y: %i 
+  Window settings:
+  Window size: width: %u height: %u 
+  WindowHeight
+  WindowLeft
+  WindowMaximized
+  WindowTop
+  WindowWidth
+  Windowed
+  Windows %d.%d (build %d.%d)
+  Windows 7 (build %d)
+  Windows 8 (build %d)
+  Windows 8.1 (build %d)
+  Windows Server 2003 (build %d)
+  Windows Server 2008 (build %d)
+  Windows Server 2008 R2 (build %d)
+  Windows Server 2012 (build %d)
+  Windows Server 2012 R2 (build %d)
+  Windows Vista (build %d)
+  Windows XP (build %d)
+  Windows version %d.%d build %d.%d not supported
+  Windows version detection mismatch: %d.%d build %d.%d (detected); %d.%d build %d.%d (registry)
+  Windows.Gaming.Input controller connected. index: %d
+  Windows.Gaming.Input controller disconnected, ignoring PS controller. index: %d
+  Windows.Gaming.Input controller disconnected, index: %d
+  Windows.Gaming.Input controller disconnected. index: %d
+  WindowsCreateStringReference
+  WindowsGetStringRawBuffer
+  WindowsVersion
+  WindsockMonk
+  Windup
+  WindupEffectsDodge
+  WindupEffectsReverse
+  invalid window size
+  is_in_anim_window
+  is_other_in_anim_window
+  large_wind
+  ly></dependency><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns="urn:schemas-microsoft-com:asm.v3"><windowsSettings><dpiAware xmlns="http://schemas.microsoft.com/SMI
+  m_pDevice->CreateCommandSignature(&descCommandSig, nullptr, IID_PPV_ARGS(&m_apCommandSignature[CMDSIGK_DrawIndexed]))
+  new Windows.Gaming.Input raw-controller found %x %x %ls %ls
+  new Windows.Gaming.Input raw-controller found ?? ??
+  normalFacing_rSideCurve_uWind
+  push_windows
+  removed Windows.Gaming.Input raw-controller %x %x %ls %ls
+  removed Windows.Gaming.Input raw-controller ?? ??
+  target_is_in_anim_window
+  uVoronoi_uWindPrev_uClumpColor_uHash
+  u_action_guidingwind
+  u_action_mapwindmenudown
+  u_action_mapwindmenuenter
+  u_action_mapwindmenuexit
+  u_action_mapwindmenuup
+  u_action_selectwindstance
+
+==================== 3_TREES_LEAVES_PETALS_FLOWERS (clean=91) ====================
+  ADD_BARK
+  BARK
+  BARKER
+  BARKER_DATA
+  BARK_DATA
+  BRANCH
+  BRANCH_NAME
+  BRANCH_STIFFNESS
+  BRANCH_SWAY_ANGLE_MAXIMUM
+  BRANCH_SWAY_DISTANCE
+  BRANCH_SWAY_SPEED
+  BRANCH_SWAY_WAVINESS
+  Bamboo
+  BambooGame
+  BambooStrike1
+  BambooStrike2
+  BambooStrike3
+  BambooStrike4
+  BambooStrike5
+  BambooStrikeExit
+  BambooTracking
+  Bark
+  BranchAttack
+  CBark
+  CBarker
+  CompleteBambooGame
+  DYNAMIC_BRANCH
+  DYNAMIC_BRANCHES
+  DYNAMIC_BRANCH_OVERRIDES
+  Dec_fern
+  Dec_moss
+  Dec_weed_whiteflower
+  FTGBRANCHK
+  Failed to allocate td->leaf_tree
+  Flower
+  FlowerSet01
+  FlowerSet02
+  FlowerSet03
+  FlowerSet04
+  FlowerSet05
+  Flowers
+  Flowers_Vibrant
+  Forest_Bamboo
+  Forest_bamboo
+  GET_DYNAMIC_BRANCH_TASKS
+  GET_DYNAMIC_BRANCH_TASKS_SET
+  GET_DYNAMIC_BRANCH_TASK_SET
+  GHOST_FLOWER_REWARD_OVERRIDE
+  Grass_RedFlower
+  IS_BARKING_ENABLED
+  IngredCoreBamboo
+  Izu_bamboo
+  JOIN_BRANCHES
+  Kam_bamboo
+  Leaf
+  LeafTint
+  Leaves
+  LotusFlower
+  MissionDynamicBranchesRefreshed
+  Moss
+  NGPFlowers
+  PreferNewMessages
+  REFRESH_DYNAMIC_BRANCHES
+  REQUEST_WARNING_BARK
+  RiverMoss
+  SBarkData
+  SBarkerData
+  SET_DYNAMIC_BRANCH_TASK
+  SHUFFLE_BARKS
+  SUBBRANCH_STIFFNESS
+  SUBBRANCH_SWAY_ANGLE_MAXIMUM
+  SUBBRANCH_SWAY_DISTANCE
+  SUBBRANCH_SWAY_SPEED
+  SUBBRANCH_SWAY_WAVINESS
+  Steam beta branch: %s
+  Steam beta branch: unknown
+  StrawFlowers
+  TGBRANCHK
+  TRUNKCAPSK
+  TRUNK_STIFFNESS
+  TRUNK_SWAY_DISTANCE
+  TRUNK_SWAY_SPEED
+  TRUNK_SWAY_WAVINESS
+  Toy_bamboo
+  Toy_moss
+  Toy_white_flower
+  TreeWindBranch
+  TreeWindSubBranch
+  TreeWindTrunk
+  bark
+  branch$%s
+
+==================== 4_SUN_SUNSET_MOON_RAYS (clean=205) ====================
+  0 means ignore SunLightZBias (use sun disc position);
+  1 means fully apply SunLightZBias.
+  A1UECgwIUG9sYXJTU0wxGjAYBgNVBAMMEVBvbGFyU1NMIENsaWVudCAyMIIBIjAN
+  ACTIVE_LEFTOVER_ENEMIES
+  AccessUnknown
+  Amount to sharpen cloud shadows for volfog, which makes crepuscular rays more visible.
+  Bias to apply to sun disk z value when calculating lighting. Makes sunrise/sunset colors more reddish-pink.
+  Biases scene exposure value for Purkinje calculation. Negative values make Purkinje effect
+  Brightness of moonlight in lux.
+  Brightness of sunlight in lux.
+  CFlare
+  CFxFlare
+  CLOUD_MIE_STRENGTH
+  COMPLETE_ON_ENEMIES_REMAINING
+  Cloud and haze particle Mie strength. (Rayleigh strength comes from VolFog settings; note that only the relative strength matters for clouds and haze particles.)
+  Cloud contrast adjustment (above midpoint). Affects Rayleigh light contribution only.
+  Cloud contrast adjustment (below midpoint). Affects Rayleigh light contribution only.
+  CloudMieStrength
+  Color of lunar radiation (in space). Affects sky, volfog, clouds, and directional light.
+  Color of solar radiation (in space). Affects sky, volfog, clouds, and directional light.
+  Controls how much to apply SunLightZBias when tracing rays towards the sun during cloud rendering.
+  DIRECTIONAL_RAYLEIGH_DESAT
+  Desaturation applied to atmospheric light used to light volfog and clouds. Also affects volfog and cloud Rayleigh scattering, if greater than VolFogRayleighScatterDesat.
+  Diameter of moon flare effect, as a multiplier of moon disk size.
+  Diameter of sun flare effect, as a multiplier of sun disk size.
+  DigitalDeluxe
+  DirectionalRayleighDesat
+  DismantleMeleeMoon
+  ENEMIES
+  Enemies
+  EnemiesSeeHero
+  FLARE
+  FLARE_DATA
+  FX_FLARE
+  FireEnemies
+  FluxLayers
+  GHI;==?AAMOONPPMQQ>@@!""
+  HalfMaskDigitalDeluxe
+  HalfMaskKitsune
+  HalfMaskKitsune02
+  HalfMaskKitsune03
+  Halo
+  HardEnemies
+  HeadshotEnemies
+  HorseDeluxe
+  Hue shift (in degrees) for Purkinje effect (-180 to 180).
+  IgnoredByEnemies
+  InvestIgniteEnemies
+  KatanaKillMoon
+  KillStaggeredEnemies
+  LEFTOVER_ENEMIES
+  Ladies and Gentlemen of the class of '99: If I could offer you only one tip for the future, sunscreen would be it.
+  LegendsClassUnlock
+  LegendsClassUnlockAvailable
+  LensFlares
+  LethalEnemies
+  Limits the maximum strength of the Purkinje effect by clamping the scene exposure
+  Log-scale intensity of moon flare effect, relative to moon disk brightness.
+  Log-scale intensity of sun flare effect, relative to sun disk brightness.
+  MOON_BLUR_MIN
+  MOON_BRIGHTNESS
+  MOON_COLOR
+  MOON_DIRECTIONAL_OVERRIDE
+  MOON_EMISSIVE_BIAS
+  MOON_FLARE_INTENSITY
+  MOON_FLARE_SIZE
+  MOON_FLARE_TINT
+  MOON_HSV_HUE
+  MOON_HSV_SATURATION
+  MOON_HSV_VALUE
+  MOON_LIGHT_COLOR
+  MOON_SIZE
+  MaskKitsune01
+  MaskKitsune02
+  MaskKitsune03
+  MaskKitsune04
+  MaskKitsune05
+  MeleeMoon
+  Mie albedo.
+  Mie scattering phase (-1 to 1).
+  Mie scattering strength.
+  Minimum Rayleigh scattering desaturation (ignored if VolFogRayleighDesat is greater). Applies to volfog and cloud scattering.
+  Minimum moon specular blur diameter in degrees. Cloud coverage may cause the actual blur amount to be greater than this.
+  Minimum sun specular blur diameter in degrees. Cloud coverage may cause the actual blur amount to be greater than this.
+  Modifies the hue of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Modifies the saturation of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Modifies the value of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Moon
+  Moon angular diameter in degrees. The real moon has a diameter of about 0.53 degrees.
+  MoonBlurMin
+  MoonBoost
+  MoonBrightness
+  MoonColor
+  MoonDirectionalOverride
+  MoonEmissiveBias
+  MoonFinisherBoost
+  MoonFlareIntensity
+  MoonFlareSize
+  MoonFlareTint
+  MoonHsvHue
+  MoonHsvSaturation
+  MoonHsvValue
+  MoonLightColor
+  MoonMaster
+  MoonSize
+  MoonSpin2
+  MoonSpin3
+  MoonStance
+  MoonStanceDirect
+  MoonStanceHud
+  NearbyEnemies
+  Note that raising this will make crepuscular rays less noticeable.
+  Otsuna
+  PCGraphicsSettings_LensFlares
+  PCGraphicsSettings_LensFlares_Desc
+  PROACTIVE_ENEMIES_FOR_FACTION
+  PURKINJE_EXPOSURE
+  PURKINJE_EXPOSURE_MAX
+  PURKINJE_SHIFT_HUE
+  PURKINJE_SHIFT_SATURATION
+  PURKINJE_STRENGTH
+  PhysFocusUnlessTargetOutlined
+  PsPlusUnknown
+  PurkinjeExposure
+  PurkinjeExposureMax
+  PurkinjeShiftHue
+  PurkinjeShiftSaturation
+  PurkinjeStrength
+  QuickfireAmmoOnMeleeChance
+  Rayleigh scattering color. The default value is taken from the literature and probably shouldn't be changed very much.
+  Rayleigh scattering strength.
+  SFlareData
+  START_ON_ENEMIES_REMAINING
+  SUNRISE_HOUR
+  SUNSET_HOUR
+  SUN_BLUR_MIN
+  SUN_BOUNCE_SCALE
+  SUN_BRIGHTNESS
+  SUN_COLOR
+  SUN_EMISSIVE_BIAS
+  SUN_FLARE_INTENSITY
+  SUN_FLARE_SIZE
+  SUN_FLARE_TINT
+  SUN_LIGHT_COLOR
+  SUN_LIGHT_Z_BIAS
+  SUN_LIGHT_Z_BIAS_FADE_IN_RANGE
+  SUN_LIGHT_Z_BIAS_SMOOTH
+  SUN_SIZE
+  SUne6
+  Saturation shift (in percent) for Purkinje effect (-100 to 100).
+  Scales intensity of sun/moonlight for volfog.
+  Scales the strength of the Purkinje effect output.
+  See also WORLD props SUN_LIGHT_Z_BIAS_FADE_IN_RANGE and SUN_LIGHT_Z_BIAS_SMOOTH.
+  SelectMoonStance
+  SetTextHaloWidth
+  Sets color of sun directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Sets the color of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Sets the minimum Rayleigh scattering desaturation for the directional light.
+  StaggerEnemies
+  StaggerHeavyWithMoonStance
+  StandoffKillEnemies
+  Sun angular diameter in degrees. The real sun has a diameter of about 0.53 degrees.
+  SunBlurMin
+  SunBounceScale
+  SunBreak
+  SunBrightness
+  SunColor
+  SunEmissiveBias
+  SunFlareIntensity
+  SunFlareSize
+  SunFlareTint
+  SunLightColor
+  SunLightZBias
+  SunSize
+  Sunny
+  Sunset
+  SupportingEnemies
+  TODP_START_SUN_ELEVATION
+  TerrifyEnemies
+  The effective desaturation also depends on the amount of cloud cover and VolFogRayleighDesat.
+  This also affects the Mie scattering in the sky.
+  This only affects Rayleigh scattering for volfog (not the sky).
+  Tint color for moon flare.
+  Tint color for sun flare.
+  Uchitsune
+  UltimateHighmoon
+  VOLFOG_MIE_STRENGTH
+  VOLFOG_RAYLEIGH_COLOR
+  VOLFOG_RAYLEIGH_DESAT
+  VOLFOG_RAYLEIGH_SCATTER_DESAT
+  VOLFOG_RAYLEIGH_STRENGTH
+  VOLFOG_SUN_INTENSITY
+  VolFogMieStrength
+  VolFogRayleighColor
+  VolFogRayleighDesat
+  VolFogRayleighScatterDesat
+  VolFogRayleighStrength
+  VolFogSunIntensity
+  a value greater than zero will cause crepuscular rays to extend all the way to the sun.
+  flare
+  halo_width
+  i.e. Limits how much cloud shadows can darken VolFog in sunlight.
+  motion_blur_pass2_and_purkinje
+  to the specified value for the purposes of the Purkinje calculations.
+  u_action_selectmoonstance
+
+==================== 5_CLOUDS_SKY_VOLFOG_ATMOSPHERE (clean=458) ====================
+  -10 means no haze at all;
+  0 means height fog is not camera-relative; 1 means it is fully camera-relative.
+  0 means very light haze;
+  10 means relatively heavy haze.
+  <SplitHorizontal>%d</SplitHorizontal>
+  ADD_FOG_OF_WAR_FOR_WORLD
+  AFFECTS_VOL_FOG
+  AMBIENT_SKY_BRIGHTNESS
+  Adjusts the brightness of the clouds. Note that this affects spec probes but not SH. Cumulative with SkyBrightness.
+  Adjusts the brightness of the haze-lit particles. Cumulative with VolFogBrightness and SkyBrightness.
+  Adjusts the brightness of the sky (including clouds and volfog). Note that this affects spec probes but not SH.
+  Adjusts the brightness of the vol fog. Note that this affects spec probes but not SH. Cumulative with SkyBrightness.
+  AmbientSkyBrightness
+  Amount by which to reduce exposure changes. A value of 0 means no reduction in exposure adaptation, while a value of 1 completely eliminates exposure changes except those driven by average sky luminance.
+  Amount of scattering in log units.
+  Amount to add to/subtract from cloud density at the horizon.
+  Amount to add to/subtract from cloud density within the cloud bank.
+  Amount to add to/subtract from cloud density within the cloud break.
+  Amount to sharpen cloud shadows for volfog, which makes crepuscular rays more visible.
+  Angular height of cloud break in degrees.
+  BAR_HORIZONTAL
+  BLOOM_MAX_SKY
+  BLOOM_SCALE_SKY
+  BLOOM_THRESHOLD_SKY
+  BLOOM_TOE_SKY
+  Backward-scattering phase function coefficient. Used where clouds are thick or shadowed.
+  BloomMaxSky
+  BloomScaleSky
+  BloomThresholdSky
+  BloomToeSky
+  CCloudsSim
+  CEraseFogOfWarVolume
+  CFxEraseFogOfWar
+  CFxResolveCloudShadow
+  CFxShSky
+  CFxSky
+  CFxSkyIbl
+  CFxVolumetric
+  CLOUDS_SIM
+  CLOUDS_SIM_DATA
+  CLOUD_BACKSCATTER
+  CLOUD_BANK_ANGLE
+  CLOUD_BANK_DENSITY_BIAS
+  CLOUD_BANK_OFFSET
+  CLOUD_BANK_TILT
+  CLOUD_BANK_TRANSITION
+  CLOUD_BILLOW_COARSE
+  CLOUD_BILLOW_FINE
+  CLOUD_BREAK_ANGULAR_HEIGHT
+  CLOUD_BREAK_DENSITY_BIAS
+  CLOUD_BREAK_DIRECTION_OVERRIDE
+  CLOUD_BREAK_ECCENTRICITY
+  CLOUD_BREAK_LIGHT_MIN
+  CLOUD_BREAK_PAN_OFFSET
+  CLOUD_BREAK_SMOOTH
+  CLOUD_BREAK_TILT_OFFSET
+  CLOUD_BRIGHTNESS
+  CLOUD_CONTRAST_HIGH
+  CLOUD_CONTRAST_LOW
+  CLOUD_CONTRAST_MID_POINT
+  CLOUD_CONTRAST_TRANSITION
+  CLOUD_DENSITY
+  CLOUD_DIR_LIGHT_MIN
+  CLOUD_EARTH_RADIUS
+  CLOUD_EARTH_RADIUS_PARALLAX
+  CLOUD_FALLOFF_HIGH
+  CLOUD_FALLOFF_LOW
+  CLOUD_FORWARD_SCATTER
+  CLOUD_FREQUENCY_PEAK
+  CLOUD_FREQUENCY_SPREAD
+  CLOUD_HEIGHT_BOTTOM
+  CLOUD_HEIGHT_TOP
+  CLOUD_HIGH_ALPHA_MAX
+  CLOUD_HIGH_ALPHA_MIN
+  CLOUD_HIGH_SCALE
+  CLOUD_HIGH_SHADOW
+  CLOUD_HIGH_SPEED
+  CLOUD_HORIZON_DENSITY_BIAS
+  CLOUD_HORIZON_DIST_KM
+  CLOUD_HORIZON_LIGHT_MIN
+  CLOUD_HORIZON_SMOOTH
+  CLOUD_LIGHT_Z_BIAS_FRACTION
+  CLOUD_MIE_STRENGTH
+  CLOUD_MULTI_SCATTER_STRENGTH
+  CLOUD_NOISE_SCALE
+  CLOUD_NOISE_SPEED_COARSE
+  CLOUD_NOISE_SPEED_FINE
+  CLOUD_NOISE_SPEED_MICRO
+  CLOUD_OFFSET_OVERRIDE
+  CLOUD_OPACITY
+  CLOUD_OPACITY_ANTIALIAS
+  CLOUD_SHADOW_COLOR
+  CLOUD_SHADOW_HEIGHT_FALLOFF
+  CLOUD_SPEED
+  CLOUD_TIME_SCALE
+  CLOUD_UNDERLIGHTING
+  CRegularGridSkyvis
+  Changed volumetric fog quality.
+  Cloud and haze particle Mie strength. (Rayleigh strength comes from VolFog settings; note that only the relative strength matters for clouds and haze particles.)
+  Cloud bank offset distance in km
+  Cloud bank rotation angle in degrees (around Z axis at world origin)
+  Cloud bank tilt angle in degrees (from vertical)
+  Cloud break offset in degrees (parallel to the horizon).
+  Cloud break offset in degrees (perpendicular to the horizon).
+  Cloud contrast adjustment (above midpoint). Affects Rayleigh light contribution only.
+  Cloud contrast adjustment (below midpoint). Affects Rayleigh light contribution only.
+  Cloud density (unitless). For historical reasons, full coverage happens around 0.62, and zero coverage around -0.35.
+  Cloud velocity (cm/s)
+  CloudBackscatter
+  CloudBankAngle
+  CloudBankDensityBias
+  CloudBankOffset
+  CloudBankTilt
+  CloudBankTransition
+  CloudBillowCoarse
+  CloudBillowFine
+  CloudBreakAngularHeight
+  CloudBreakDensityBias
+  CloudBreakDirectionOverride
+  CloudBreakEccentricity
+  CloudBreakLightMin
+  CloudBreakPanOffset
+  CloudBreakSmooth
+  CloudBreakTiltOffset
+  CloudBreaks
+  CloudBrightness
+  CloudContrastHigh
+  CloudContrastLow
+  CloudContrastMidPoint
+  CloudContrastTransition
+  CloudDensity
+  CloudDirLightMin
+  CloudEarthRadius
+  CloudEarthRadiusParallax
+  CloudFalloffHigh
+  CloudFalloffLow
+  CloudForwardScatter
+  CloudFrequencyPeak
+  CloudFrequencySpread
+  CloudHeightBottom
+  CloudHeightTop
+  CloudHighAlphaMax
+  CloudHighAlphaMin
+  CloudHighScale
+  CloudHighShadow
+  CloudHighSpeed
+  CloudHorizonDensityBias
+  CloudHorizonDistKm
+  CloudHorizonLightMin
+  CloudHorizonSmooth
+  CloudLightZBiasFraction
+  CloudMieStrength
+  CloudMultiScatterStrength
+  CloudNoiseScale
+  CloudNoiseSpeedCoarse
+  CloudNoiseSpeedFine
+  CloudNoiseSpeedMicro
+  CloudOffsetOverride
+  CloudOpacity
+  CloudOpacityAntialias
+  CloudShadowColor
+  CloudShadowHeightFalloff
+  CloudSpeed
+  CloudTimeScale
+  CloudUnderlighting
+  Cloudfile %d %s changed(%s)
+  Cloudfile %d ? changed(%s)
+  Clouds
+  Clouds Ind Args
+  Clouds::Noise%s
+  Clouds::NoisePerlin%d
+  Clouds::NoiseWorley%d
+  Color of fully-shadowed clouds. Values greater than 0 simulate multiple scattering and/or ground reflection.
+  Color of lunar radiation (in space). Affects sky, volfog, clouds, and directional light.
+  Color of solar radiation (in space). Affects sky, volfog, clouds, and directional light.
+  Controls how much to apply SunLightZBias when tracing rays towards the sun during cloud rendering.
+  Controls the cloud extinction coefficient.
+  Controls the earth radius for the purposes of horizon occlusion. Affects volfog and clouds.
+  Controls the rate of the exponential height fog falloff with z (cm units).
+  Controls the strength of the cloud multiple-scattering approximation.
+  Controls the strength of the particle multiple-scattering approximation in the back-scattering direction. Valid range is 0-1.
+  Controls the strength of the particle multiple-scattering approximation in the forward-scattering direction. Valid range is 0-1.
+  Controls the width of the cloud break relative to its height.
+  Controls the width of the cloud break transition.
+  Controls the width of the transition when applying CloudHorizonDensityBias.
+  Controls whether Depth Blur settings apply to the sky.
+  DEPTH_BLUR_ENABLE_SKY_BLUR
+  DIRECTIONAL_HORIZON_ANGLE_MIN
+  DIRECTIONAL_HORIZON_FALLOFF
+  DIR_LIGHT_BLUR_CLOUDY_MAX
+  DIR_LIGHT_BLUR_CLOUD_THRESHOLD
+  Degree of sky polarization (0-1).
+  DepthBlurEnableSkyBlur
+  Desaturation applied to atmospheric light used to light volfog and clouds. Also affects volfog and cloud Rayleigh scattering, if greater than VolFogRayleighScatterDesat.
+  DirectionalHorizonAngleMin
+  DirectionalHorizonFalloff
+  Distance to horizon (km) for purposes of applying CloudHorizonDensityBias.
+  ERASE_FOG_OF_WAR_FOR_WORLD_AND_SAVE_AT
+  ERASE_FOG_OF_WAR_FOR_WORLD_AT
+  ERASE_FOG_OF_WAR_FOR_WORLD_IN_VOLUME
+  ERASE_FOG_OF_WAR_VOLUME
+  ERASE_FOG_OF_WAR_VOLUME_DATA
+  ERASE_FOG_OF_WAR_WITHIN_REGION
+  FX_ERASE_FOG_OF_WAR
+  FX_RESOLVE_CLOUD_SHADOW
+  FX_SH_SKY
+  FX_SKY
+  FX_SKY_IBL
+  FX_VOLUMETRIC
+  Fixed shadowing value for the high cloud layer.
+  FogOfWarMask
+  FogRevealScale
+  Fog_Heavy
+  Forward-scattering phase function coefficient. Used where clouds are thin and unshadowed.
+  HORIZON_DENSITY_BIAS
+  HORIZON_DIST_KM
+  HORIZON_LIGHT_MIN
+  HORIZON_SMOOTH
+  HeadbandHorizon
+  Height (z coordinate) of the bottom of the cloud layer (cm).
+  Height (z coordinate) of the top of the cloud layer (cm).
+  Horizon
+  Horizontal
+  Horizontal cursor delta
+  Horizontal offset of sword glint light (assuming sword is vertical). Positive values move light away from the sharp edge of the sword.
+  Horizontal scroll
+  How quickly the directional light intensity decreases as it goes below the horizon.
+  IS_HORIZONTAL
+  In polycuts, speeds up or slows down cloud animation.
+  LIGHT_AFFECTS_VOL_FOG
+  Light elevation angle at which horizon occlusion is 0%. Affects sky and clouds.
+  Light elevation angle at which horizon occlusion is 0%. Affects volfog and clouds.
+  Light elevation angle at which horizon occlusion is 100%. Affects sky and clouds.
+  Light elevation angle at which horizon occlusion is 100%. Affects volfog and clouds.
+  Locks the clouds to a specific offset
+  Log-scale bloom threshold for sky. A value of 0 sets the threshold at 1.0 (exposure relative).
+  Log-scale exposure bias for sky pixels.
+  Log-scale maximum output of bloom bright pass filter for sky pixels. Can be negative.
+  Log-scale midpoint for cloud contrast adjustment. A value of zero corresponds to the average log luminance.
+  Log-scale smoothing factor for sky bright-pass transition. Can be negative.
+  Lower limit on fraction of directional light that penetrates clouds.
+  Master scaling factor for cloud noise.
+  Maximum exposure value for automatic exposure adaptation, relative to sky
+  Maximum opacity of the high cloud layer.
+  Mie scattering phase (-1 to 1).
+  Mie scattering strength.
+  Minimum Rayleigh scattering desaturation (ignored if VolFogRayleighDesat is greater). Applies to volfog and cloud scattering.
+  Minimum angle from the horizon to the directional light in degrees (up is positive).
+  Minimum cloud shadow color lift for ambient lighting. Prevents volfog from becoming too dark in shadow.
+  Minimum exposure value for automatic exposure adaptation, relative to sky
+  Minimum light transmittance at the horizon.
+  Minimum light transmittance in the cloud break.
+  Minimum moon specular blur diameter in degrees. Cloud coverage may cause the actual blur amount to be greater than this.
+  Minimum opacity of the high cloud layer.
+  Minimum sun specular blur diameter in degrees. Cloud coverage may cause the actual blur amount to be greater than this.
+  MisterEvil
+  Modifies the hue of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Modifies the saturation of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Modifies the value of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Overrides the directional light direction for determining the position of the cloud break.
+  PCGraphicsSettings_VolumetricFog
+  PCGraphicsSettings_VolumetricFog_Desc
+  PCGraphicsSettings_VolumetricLighting
+  PCGraphicsSettings_VolumetricLighting_Desc
+  Peak of cloud noise frequency spectrum, in log units.
+  Positive values correspond to forward scattering, negative values to backward scattering.
+  REFERENCE_SKY
+  REF_SKY_CUSTOM
+  REGULAR_GRID_SKYVIS
+  REGULAR_GRID_SKYVIS_DATA
+  RESET_FOG_OF_WAR_FOR_WORLD
+  RETRACT_HORIZONTAL_PULL
+  Radius of Earth (in km) to use for cloud layer curvature.
+  Radius of Earth (in km) to use for cloud layer parallax.
+  Rayleigh scattering color. The default value is taken from the literature and probably shouldn't be changed very much.
+  Rayleigh scattering strength.
+  Relative speed of the high cloud layer.
+  Relative speed of the highest-frequency cloud noise textures.
+  Relative speed of the lowest-frequency cloud noise textures.
+  Relative speed of the middle-frequency cloud noise textures.
+  SCloudsSimData
+  SETUP_HORIZONTAL_PULL
+  SET_HORIZON_JOINT
+  SEraseFogOfWarVolumeData
+  SH Sky Intermediate
+  SH Sky Log Lum Intermediate
+  SH Sky Luminance
+  SH Sky Result
+  SKYK
+  SKY_BIAS
+  SKY_BOUNCE_SCALE
+  SKY_BRIGHTNESS
+  SKY_BRIGHTNESS_BIAS
+  SKY_EXPOSURE_BIAS
+  SKY_HORIZON_OCCLUSION_ANGLE_MAX
+  SKY_HORIZON_OCCLUSION_ANGLE_MIN
+  SKY_LIGHT_Z_SCALE
+  SKY_POLARIZATION
+  SKY_VISIBILITY_PROBES
+  SKyu
+  SRegularGridSkyvisData
+  SSkyVisibilityProbes
+  STICKY_HORIZON_OFFSET
+  STIPPLE_NEAR_RADIUS_HORIZONTAL
+  SWORD_GLINT_OFFSET_HORIZONTAL
+  Scale of noise for the high cloud layer.
+  Scales intensity of ambient light for volfog.
+  Scales intensity of local lights for volfog (0 disables and improves performance).
+  Scales intensity of sun/moonlight for volfog.
+  Scales the computed average volfog shadow color. The difference between this and VolFogAmbient is that this maintains directional and ambient energy conservation, while VolFogAmbient affects the total energy by independently scaling the ambient light. Note this can only reduce the brightness in shadow; use VolFogCloudShadowLiftMin or VolFogAmbient 
+  Scales z (altitude) values when computing volfog and cloud lighting.
+  Screen-space radius of sphere around focus object that should be stippled out (value used when camera is horizontal)
+  Sets color of sun directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Sets the color of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+  Sets the minimum Rayleigh scattering desaturation for the directional light.
+  Shadow falloff amount at a height of CloudFalloffLow from the bottom of the cloud layer.
+  Shadowing factor applied to volfog when directional shadows are disabled
+  Sky Only Queue
+  Sky::DeltaE
+  Sky::DeltaJM
+  Sky::DeltaJR
+  Sky::DeltaSM
+  Sky::DeltaSR
+  Sky::E
+  Sky::InscatterCur1
+  Sky::InscatterCur2
+  Sky::J1
+  Sky::J1 Copy
+  Sky::J2
+  Sky::J2 Copy
+  Sky::LightCloudCur1
+  Sky::LightCloudCur2
+  Sky::LightCur1
+  Sky::LightCur2
+  Sky::S1
+  Sky::S2
+  SkyBounceScale
+  SkyBoxTranslucent
+  SkyBrightness
+  SkyExposureBias
+  SkyHorizonOcclusionAngleMax
+  SkyHorizonOcclusionAngleMin
+  SkyLightZScale
+  SkyPolarization
+  SmokeCloud
+  Spread (width) of cloud noise frequency spectrum.
+  StippleNearRadiusHorizontal
+  StrategistHorizon
+  Strength of cloud opacity antialiasing.
+  SwordGlintOffsetHorizontal
+  The density scale of the exponential height fog.
+  The density scale of the sigmoid height fog above the transition. Use with caution since
+  The density scale of the sigmoid height fog below the transition.
+  The effective desaturation also depends on the amount of cloud cover and VolFogRayleighDesat.
+  The height of the sigmoid height fog transition.
+  The minimum amount that VolFog can be affected by directional lights.
+  The z value at which the sigmoid height fog transition starts.
+  This also affects the Mie scattering in the sky.
+  This only affects Rayleigh scattering for volfog (not the sky).
+  USE_HAZE_LIGHTING
+  VOLFOG_ALBEDO
+  VOLFOG_AMBIENT
+  VOLFOG_BRIGHTNESS
+  VOLFOG_CLOUD_SHADOW_LIFT_MIN
+  VOLFOG_CLOUD_SHADOW_SHARPENING
+  VOLFOG_DIR_LIGHT_MIN
+  VOLFOG_EXP_HEIGHT_STRENGTH
+  VOLFOG_EXP_HEIGHT_Z_FADE
+  VOLFOG_HEIGHT_ABOVE
+  VOLFOG_HEIGHT_BELOW
+  VOLFOG_HEIGHT_FADE
+  VOLFOG_HEIGHT_RELATIVE
+  VOLFOG_HEIGHT_Z
+  VOLFOG_HORIZON_OCCLUSION_ANGLE_MAX
+  VOLFOG_HORIZON_OCCLUSION_ANGLE_MIN
+  VOLFOG_HORIZON_OCCLUSION_RADIUS_BASE
+  VOLFOG_LOCAL_INTENSITY
+  VOLFOG_LOCAL_PHASE
+  VOLFOG_MIE_STRENGTH
+  VOLFOG_PARTICLE_BRIGHTNESS
+  VOLFOG_PARTICLE_MULTI_BACK_SCATTER_STRENGTH
+  VOLFOG_PARTICLE_MULTI_FORWARD_SCATTER_STRENGTH
+  VOLFOG_PHASE
+  VOLFOG_RAYLEIGH_COLOR
+  VOLFOG_RAYLEIGH_DESAT
+  VOLFOG_RAYLEIGH_SCATTER_DESAT
+  VOLFOG_RAYLEIGH_STRENGTH
+  VOLFOG_SCATTERING
+  VOLFOG_SHADOW_DEFAULT
+  VOLFOG_SHADOW_GAIN
+  VOLFOG_SUN_INTENSITY
+  VOLUMETRIC_INTENSITY
+  VOLUMETRIC_ONLY
+  VOLUMETRIC_PHASE
+  VOLUMETRIC_SCATTERING
+  Values of 0 or above are valid, with 0 decreasing proportional to light's sky luminance contribution
+  Vol Fog Light Bitarrays
+  Vol Fog Light Indices
+  VolFog::Final
+  VolFog::Light
+  VolFog::LocalAccum0
+  VolFog::LocalAccum1
+  VolFog::ShadowAccum0
+  VolFog::ShadowAccum1
+  VolFogAlbedo
+  VolFogAmbient
+  VolFogBrightness
+  VolFogCloudShadowLiftMin
+  VolFogCloudShadowSharpening
+  VolFogDirLightMin
+  VolFogExpHeightStrength
+  VolFogExpHeightZFade
+  VolFogHeightAbove
+  VolFogHeightBelow
+  VolFogHeightFade
+  VolFogHeightRelative
+  VolFogHeightZ
+  VolFogHorizonOcclusionAngleMax
+  VolFogHorizonOcclusionAngleMin
+  VolFogHorizonOcclusionRadiusBase
+  VolFogLocalIntensity
+  VolFogLocalPhase
+  VolFogMieStrength
+  VolFogParticleBrightness
+  VolFogParticleMultiBackScatterStrength
+  VolFogParticleMultiForwardScatterStrength
+  VolFogPhase
+  VolFogRayleighColor
+  VolFogRayleighDesat
+  VolFogRayleighScatterDesat
+  VolFogRayleighStrength
+  VolFogScattering
+  VolFogShadowDefault
+  VolFogShadowGain
+  VolFogSunIntensity
+  Volfog
+  Volfog local light phase (-1 to 1).
+  Volumetric Fog: %s
+  VolumetricFogQuality
+  Width of cloud bank transition in km
+  at the horizon, and larger values decreasing more quickly.
+  copy_packed_sky_lut_2d
+  copy_packed_sky_lut_3d
+  copy_sky_lut
+  copy_sky_lut_2d
+  copy_sky_lut_3d
+  erase_fog_of_war
+  i.e. Limits how much cloud shadows can darken VolFog in sunlight.
+  ignore_fog_of_war
+  nFog
+  resolve_cloud_shadow
+  resolve_cloud_shadow_downsampled
+  sky_ibl
+  tile_max_horizontal
+  titleCloudStorage
+  volumetric
+  volumetric_spot_inside
+  volumetric_spot_outside
+
+==================== 6_WEATHER_AMBIENT_PARTICLES (clean=565) ====================
+  %sbasic constraints : CA=%s
+  -record-crash-video
+  ACTIVE_HERO_TRAINING_TAGS
+  ACTIVE_ROSTER_TRAINING_TAGS
+  ADD_CONSTRAINT
+  ADD_MEMBER_HANDLER
+  AddParticleMeshes
+  Adjusts the brightness of the haze-lit particles. Cumulative with VolFogBrightness and SkyBrightness.
+  Akashima
+  AlwaysAllowDash
+  AmmoFlashBomb
+  AnyDash
+  AzamoTrainee
+  BCryptCreateHash
+  BCryptDestroyHash
+  BCryptFinishHash
+  BCryptHashData
+  BackDash
+  BackDashFromTarget
+  Bash
+  Basic Constraints
+  BrutalLightning
+  CANCEL_TRAINER_REQUEST
+  CConstrained
+  CDisableWeather
+  CDismemberFragment
+  CFxDeferredSnowMeta
+  CFxFilmGrain
+  CFxParticle
+  CFxParticleDeferred
+  CFxParticleDeferredShadow
+  CFxParticleDeferredVelocity
+  CFxParticleDisplacement
+  CFxParticleDistort
+  CFxParticleDownsample
+  CFxParticleMetaball
+  CFxParticleMetaballShadow
+  CFxParticleRipple
+  CFxParticleShadow
+  CFxParticleTranslucent
+  CFxParticleUi
+  CFxParticleUiPostMovie
+  CFxParticleUpsample
+  CFxParticleWater
+  CFxTerrain
+  CFxTerrainDecal
+  CFxWetnessDeferred
+  CHARACTER_SNOW_LAYER
+  CHiddenStash
+  CLEAR_MEMBER_BLACKLIST
+  CMemberStatusSnapshotComp
+  COALESCE_PARTICLES
+  COMPLETE_CUSTOM_TRAINER
+  COMPLETE_MEMBER_HANDLER
+  CONSTRAIN
+  CONSTRAINED
+  CONSTRAINED_DATA
+  CONSTRAINED_HARNESS
+  CONSTRAIN_ROTATION
+  CParticleEmitterInstance
+  CParticleEmitterNew
+  CParticleFocusOverride
+  CParticleFragment
+  CParticleFragmentSet
+  CParticleMesh
+  CParticleSystemInstance
+  CParticleSystemNew
+  CParticleThrottle
+  CParticleWindSphere
+  CREATE_STASH_THUNK
+  CSM1_RAIN_SHADOW_DISTANCE
+  CSM1_RAIN_SHADOW_NORMAL_OFFSET
+  CSM1_RAIN_SHADOW_POLYGON_OFFSET
+  CSM1_RAIN_SHADOW_POLYGON_OFFSET_SLOPE_SCALE
+  CStashThunk
+  CTerrain
+  CTerrainFocusOverride
+  CTerrainGridSubdivisionOverride
+  CTerrainMaterialThunk
+  CTrainer
+  CTrainerTask
+  CTrainingComponent
+  CTrainingTagThunk
+  CTrainingTagThunk slotheap
+  CWeatherMaker
+  CWeatherMakerSnapshotComp
+  CWeatherOverride
+  CWeatherPocket
+  CWeatherRequestThunk
+  CancelCustomTrainer
+  Changed film grain strength.
+  Changed terrain detail.
+  CharacterSnowLayer
+  CloneTerrainMaterial
+  Cloud and haze particle Mie strength. (Rayleigh strength comes from VolFog settings; note that only the relative strength matters for clouds and haze particles.)
+  CompEventTrainingComplete
+  Controls how many samples POM on the terrain does. 0 is the expected value during gameplay.
+  Controls the depth scaling of the parallax occlusion mapping on terrain.
+  Controls the maximum number of shells that will be drawn for fur MetaShaders.
+  Controls the strength of the particle multiple-scattering approximation in the back-scattering direction. Valid range is 0-1.
+  Controls the strength of the particle multiple-scattering approximation in the forward-scattering direction. Valid range is 0-1.
+  Crash
+  Crashing Due to PlayGo Hang
+  CursedHealthDrain
+  CursedHealthDrainDmg
+  CursedLightning
+  CursedStorms
+  DESIRED_MEMBERS
+  DISABLE_WEATHER
+  DISMEMBER
+  DISMEMBER_FRAGMENT
+  DISMEMBER_FRAGMENT_DATA
+  DISSOLVE_TO_PARTICLES
+  DROP_DISMEMBER_FRAGMENT
+  DYNAMIC_BLOOD_POROUS_WETNESS_BIAS
+  Dash
+  DashAttack
+  DashDuck
+  DebuffCripple
+  DeleteParticles
+  DevParticles
+  DevTerrain
+  DismemberFearChance
+  DisplaySettings_GPUParticles
+  Distort - Elastic Trash
+  DownDash
+  DrainLife
+  Drive - Amp Drainer
+  Drive - Tube Drainer
+  DuckinTheRain
+  DyingEmbers
+  ENABLE_AUTOMATIC_WATERLINE_WETNESS
+  ENSURE_MEMBER_ON_BLACKLIST
+  EXCLUDED_WEATHER
+  EnableAutomaticWaterlineWetness
+  EnableWetness
+  Enables terrain virtual texture closeup mode
+  Error 0x%x returned by BCryptCreateHash
+  Error 0x%x returned by BCryptFinishHash
+  Error 0x%x returned by BCryptHashData
+  FILM_GRAIN
+  FIRE_INITIAL_PARTICLE_SYSTEM
+  FLASH_ANIMATION
+  FLAVOR_WITH_CONSTRAINED_ANCESTRY
+  FTRAINGROUPK
+  FUSE_BURN_PARTICLE_SYSTEM
+  FX_DEFERRED_SNOW_META
+  FX_FILMGRAIN
+  FX_PARTICLE
+  FX_PARTICLE_DEFERRED
+  FX_PARTICLE_DEFERRED_SHADOW
+  FX_PARTICLE_DEFERRED_VELOCITY
+  FX_PARTICLE_DISPLACEMENT
+  FX_PARTICLE_DISTORT
+  FX_PARTICLE_DOWNSAMPLE
+  FX_PARTICLE_METABALL
+  FX_PARTICLE_METABALL_SHADOW
+  FX_PARTICLE_RIPPLE
+  FX_PARTICLE_SHADOW
+  FX_PARTICLE_TRANSLUCENT
+  FX_PARTICLE_UI
+  FX_PARTICLE_UI_POST_MOVIE
+  FX_PARTICLE_UPSAMPLE
+  FX_PARTICLE_WATER
+  FX_TERRAIN
+  FX_TERRAIN_DECAL
+  FX_WETNESS_DEFERRED
+  FillPostWeather
+  FilmGrain
+  FilmGrainStrength
+  FlashBomb
+  FlashBombBlindDTScale
+  FlashBombRadius
+  FlashGrenadier
+  FlashOfSteel
+  FlashOnDeath
+  FlashWindowEx
+  ForceLegendsTrainer
+  GatheringStorm
+  GhostParticleSystem
+  HIDDEN_STASH
+  HIDDEN_STASH_DATA
+  HalfMaskStash
+  HalfMaskStashLarge
+  Hash
+  HeadHashihimeMask
+  Height (cm) of ocean swash on beach
+  HeroDrain
+  HoldDash
+  INACTIVE_HERO_TRAINING_TAGS
+  INACTIVE_ROSTER_TRAINING_TAGS
+  INCLUDED_WEATHER
+  IS_IN_RETRAINABLE_STATE
+  IS_MEMBER_HANDLER_COMPLETE
+  IS_RUNNING_TRAINER
+  IS_TRAINING_TAG_SET
+  If enabled, adds wetness bias to objects near the surface of water.
+  ImmuneFlashPoison
+  In between TerrainGrassSpecFadeStart and TerrainGrassSpecFadeEnd, the specular value is interpolated.
+  IndustrialNoize
+  InvertHeightPuddle0
+  InvertHeightPuddle1
+  InvertHeightPuddle2
+  IsParticleMask
+  Izu_kashine
+  JsonHash
+  Kashine
+  KashineA
+  KatanaSlash
+  KatanaWithdrawSlash
+  KillWithLightningSlash
+  LargeTerrainNode
+  LightningSlash
+  LightningStrikeChance
+  Low and trashy at low gains, high and noisy at high gains
+  MEMBER_ANIM
+  MEMBER_COUNT
+  MEMBER_INDEX_FROM_ANIM
+  MEMBER_LIST
+  MINIMUM_MEMBERS
+  MemberStatus
+  MemberUse
+  MenuTrainer
+  MissionTrainingYuna
+  MongolFlashBomb
+  Mountain_snowy
+  Multiplier for the specularity of grassy terrain when it is far from the camera.
+  Multiplier for the specularity of grassy terrain when it is near to the camera.
+  Nice trashy sounds at low input drives. Extreme breakups at high gains
+  OCEAN_SWASH_HEIGHT
+  ON_TRAINING_COMPLETE
+  OceanSwashHeight
+  OmiTraining
+  OnAddMemberStep
+  OnMarkedForRetrain
+  OnRemoveMemberStep
+  OnTrainsChange
+  OniChargeBackDash
+  OniTeleportDash
+  PARTICLE_CAP
+  PARTICLE_COUNT_RATIO
+  PARTICLE_EMITTER_INSTANCE
+  PARTICLE_EMITTER_NEW
+  PARTICLE_EMITTER_NEW_DATA
+  PARTICLE_FOCUS_OVERRIDE
+  PARTICLE_FRAGMENT
+  PARTICLE_FRAGMENT_DATA
+  PARTICLE_FRAGMENT_SET
+  PARTICLE_FRAGMENT_SET_DATA
+  PARTICLE_MESH
+  PARTICLE_MESH_DATA
+  PARTICLE_SYSTEM_INSTANCE
+  PARTICLE_SYSTEM_NEW
+  PARTICLE_SYSTEM_NEW_DATA
+  PARTICLE_THROTTLE
+  PARTICLE_WEATHER_COLOR
+  PARTICLE_WIND_SPHERE
+  PARTICLE_WIND_SPHERE_DATA
+  PCGraphicsSettings_FilmGrainStrength
+  PCGraphicsSettings_FilmGrainStrength_Desc
+  PCGraphicsSettings_ParticleLighting
+  PCGraphicsSettings_ParticleLighting_Desc
+  PCGraphicsSettings_TerrainDetail
+  PCGraphicsSettings_TerrainDetail_DESC
+  PCWarning_OutOfVideoMemoryCrash
+  POS_MEMBER_CENTROID
+  PROC_ALIGN_TO_TERRAIN
+  PSPC crashhandler: thread: %d
+  PSPC mainthread-crashhandler: thread: %d
+  PSPCCrashH
+  PUDDLE_ALPHA
+  PUDDLE_COLOR
+  PUDDLE_FRINGE
+  PUDDLE_FRINGE_THRESHOLD
+  PUDDLE_THRESHOLD
+  Particle DrawIndexIndirectArgs
+  Particle DrawIndirectArgs
+  Particle Emitter Out
+  Particle Events
+  Particle Light Bitarrays
+  Particle Light Indices
+  Particle Out [0]
+  Particle Out [1]
+  Particle Sort Scratch
+  Particle State
+  ParticleBillboard
+  ParticleBoundingBoxCenter
+  ParticleLighting
+  ParticleObject
+  ParticleStrip
+  ParticleSystem
+  ParticleWeatherColor
+  Particles
+  PomRelativePuddle
+  PostConstraints
+  PostDash
+  PreConstraint2
+  PreConstraints
+  PressDash
+  ProjectedDecalInteractWithPuddles
+  Puddle
+  PuddleOnly
+  REGISTER_AS_KUROSAWA_GRAIN
+  REGISTER_THROW_AIM_SPLASH
+  REMOVE_DRIVER_CONSTRAINTS
+  REMOVE_MEMBER_FROM_BLACKLIST
+  REQUEST_TRAINER
+  RETRAINK
+  RETRAIN_DELAY
+  RETRAIN_KIND
+  RUN_TRAINER_ON_AVAILABLE
+  Rain
+  Rain Shadow Map %d
+  Rate of puddle accumulation/evaporation.
+  ReleaseDash
+  Remember CCS message
+  RemoveParticleMeshes
+  RemoveParticleMeshesFade
+  Retrain
+  Ripple
+  Ripple Map
+  RunBash
+  RunCustomTrainer
+  SConstrainedData
+  SDismemberFragmentData
+  SELF_SHADOW_PARTICLE
+  SETUP_DISMEMBERMENT
+  SET_ACTIVE_TRAINER
+  SET_PENDING_TRAINER
+  SET_STASH_TASK_PATHS
+  SET_WEATHER
+  SHOW_MEMBER_DESCENDANTS
+  SHiddenStashData
+  SPAWN_PARTICLES
+  SPLASHK
+  SParticleEmitterNewData
+  SParticleFragmentData
+  SParticleFragmentSetData
+  SParticleMeshData
+  SParticleSystemNewData
+  SParticleWindSphereData
+  STASH_THUNK
+  STerrainData
+  STerrainGridSubdivisionOverrideData
+  STerrainNodeLoaded
+  STrainerData
+  STrainerTaskData
+  STrainingComponentData
+  SWeatherMakerData
+  SWeatherOverrideData
+  SWeatherPocketData
+  Sample rate aliasing for lo-fi digital trash
+  Sashimono
+  SashimonoMonk
+  SashimonoTaker
+  Server used HashAlgorithm %d
+  Server used unsupported HashAlgorithm %d
+  ShimuraOmiTraining
+  SmallTerrainNode
+  Snow
+  Snow_Forest
+  Snow_OpenField
+  SpatialHash
+  SplashAndContinue
+  SplashMovie
+  StanceTrainer
+  Storm
+  Straight bit truncation for lo-fi digital trash
+  StreamHash
+  SwordKatanaSakaiStorm
+  SwordSwingFxAsh
+  SwordSwingFxRainbow
+  TERRAIN
+  TERRAIN_CLOSEUP_MODE
+  TERRAIN_DATA
+  TERRAIN_FOCUS_OVERRIDE
+  TERRAIN_GRASS_SPEC_FADE_END
+  TERRAIN_GRASS_SPEC_FADE_START
+  TERRAIN_GRASS_SPEC_FAR_VALUE
+  TERRAIN_GRASS_SPEC_NEAR_VALUE
+  TERRAIN_GRID_SUBDIVISION_OVERRIDE
+  TERRAIN_GRID_SUBDIVISION_OVERRIDE_DATA
+  TERRAIN_MATERIAL_THUNK
+  TERRAIN_NODE_LOADED
+  TERRAIN_POM_DEPTH
+  TERRAIN_POM_PUDDLE_HEIGHT
+  TERRAIN_POM_QUALITY
+  TRAINDELK
+  TRAINER
+  TRAINERK
+  TRAINER_DATA
+  TRAINER_GROUP
+  TRAINER_KIND
+  TRAINER_REQUESTS
+  TRAINER_TASK
+  TRAINER_TASK_DATA
+  TRAINGROUPK
+  TRAINING_COMPONENT
+  TRAINING_COMPONENT_DATA
+  TRAINING_TAG_THUNK
+  TRAINING_WEAPON_KIND
+  TRAINREQTS
+  TRAINS
+  TRIGGER_SPLASH_TYPE
+  TRY_CANCEL_TRAINER
+  TRY_FORCE_MELEE_TRAINER
+  TRY_RUN_TRAINER
+  TantoSlash
+  TargetLegendsLobbyOrTrainer
+  Terrain
+  Terrain Detail: %s
+  Terrain Material
+  Terrain:NearbyHeight
+  TerrainBlend
+  TerrainBlendIgnoresHeight
+  TerrainCloseupMode
+  TerrainDecal
+  TerrainDetail
+  TerrainGrassSpecFadeEnd
+  TerrainGrassSpecFadeStart
+  TerrainGrassSpecFarValue
+  TerrainGrassSpecNearValue
+  TerrainPomDepth
+  TerrainPomQuality
+  TerrainTile
+  TexCharacterSnowLayer
+  TexNormalPuddle
+  TexWetnessBias
+  TexWetnessBias1
+  TexWetnessBias2
+  The CRL is signed with an unacceptable hash.
+  The certificate is signed with an unacceptable hash.
+  The distance at which the multiplier for specularity of grassy terrain becomes TerrainGrassSpecFarValue.
+  The distance at which the multiplier for specularity of grassy terrain becomes TerrainGrassSpecNearValue.
+  The distance at which this takes full effect is set with TerrainGrassSpecFadeEnd.
+  The distance at which this value starts to fall off is set with TerrainGrassSpecFadeStart.
+  ThePerfectStorm
+  ThrowFlashBomb
+  Thunder
+  TrainBowStealth
+  Trainer
+  TrainerTaskCompleted
+  TrainerTaskStartedRunning
+  Training
+  TrainingTagsChanged
+  Trashy fuzz with unique voltage draining properties
+  UiDissolveToParticles
+  UseHeight2ForPuddle
+  Used by particle systems to add more variety to weather states
+  UsesShimuraTrainingReactions
+  UvAnimationPuddle
+  UvTransformPuddle
+  VOLFOG_PARTICLE_BRIGHTNESS
+  VOLFOG_PARTICLE_MULTI_BACK_SCATTER_STRENGTH
+  VOLFOG_PARTICLE_MULTI_FORWARD_SCATTER_STRENGTH
+  VolFogParticleBrightness
+  VolFogParticleMultiBackScatterStrength
+  VolFogParticleMultiForwardScatterStrength
+  WATERLINE_WETNESS_AMOUNT
+  WATERLINE_WETNESS_DZ_MAX
+  WATERLINE_WETNESS_DZ_MIN
+  WATERLINE_WETNESS_NOISE_SCALE
+  WATERLINE_WETNESS_NOISE_STRENGTH
+  WEATHERCATK
+  WEATHERK
+  WEATHER_MAKER
+  WEATHER_MAKER_DATA
+  WEATHER_OVERRIDE
+  WEATHER_OVERRIDE_DATA
+  WEATHER_POCKET
+  WEATHER_POCKET_DATA
+  WEATHER_REQUEST_THUNK
+  WEATHER_REQUEST_THUNK (Splice)
+  WETNESS
+  WETNESS_CHARACTER
+  WETNESS_DIFFUSE_DARKENING_STRENGTH
+  WETNESS_DROPLET_MAP_UV_SCALE
+  WETNESS_HARD_DROPLET_HARDNESS
+  WETNESS_NOISE_INTENSITY
+  WETNESS_NOISE_PUDDLE_INTENSITY
+  WETNESS_NOISE_SCALE
+  WETNESS_NOISE_SPEED
+  WETNESS_NORMAL_MAP_STRENGTH
+  WETNESS_PUDDLE
+  WETNESS_PUDDLE_FILL_RATE
+  WETNESS_RIPPLES
+  WETNESS_RIPPLE_MAP_UV_SCALE
+  WETNESS_SOFT_DROPLET_HARDNESS
+  WETNESS_STREAK
+  WETNESS_WALL
+  WaitForTerrainDraw
+  WaterDepthWetness
+  WaterlineWetness
+  Weather
+  WeatherMaker
+  WeatherMakerStateChanged
+  Wetness
+  Wetness Bias
+  Wetness multiplier for characters
+  Wetness multiplier for walls and dynamic objects
+  Wetness value for static objects
+  WetnessBiasBlendMode
+  WetnessCharacter
+  WetnessNoiseIntensity
+  WetnessNoisePuddleIntensity
+  WetnessNoiseScale
+  WetnessNoiseSpeed
+  WetnessPuddle
+  WetnessPuddleFillRate
+  WetnessRipples
+  WetnessStreak
+  WetnessWall
+  ZUpSnow
+  ZUpSnowNoise
+  ZUpSnowObjectUp
+  ZUpSnowRainShadow
+  Z_UP_SNOW_TEXTURE_SIZE
+  brainpool256r1
+  brainpool384r1
+  brainpool512r1
+  brainpoolP256r1
+  brainpoolP384r1
+  brainpoolP512r1
+  cashregistertoy
+  ciphersuite mismatch: no suitable hash algorithm for signature algorithm %d
+  client hello v3, signature_algorithm ext: hash alg %d not supported
+  client hello v3, signature_algorithm ext: match sig %d and hash %d
+  client hello v3, signature_algorithm ext: unknown hash alg encoding %d
+  crashReport
+  film_grain
+  id-ce-basicConstraints
+  m_lm_training.sprig
+  member
+  members
+  no hash algorithm for signature algorithm %d - should not happen
+  or(AnyAttack, AnyCancel, AnyDash)
+  or(AnyAttack, AnyCancel, AnyDash, AlwaysAllowDash)
+  or(AnyAttack, AnyCancel, AnyDash, AnySlide)
+  parameters hash
+  particle_resample
+  particle_shadow
+  pick hash algorithm %d for signing
+  received out-of-order ChangeCipherSpec - remember
+  resolve_rain_shadow_map
+  sceVoiceChatGetChannelMemberActiveChannelMatchingState
+  sceVoiceChatGetChannelMemberVoiceConnectionState
+  sceVoiceChatGetChatChannelMemberInfoList
+  sceVoiceChatGetChatGroupMemberInfoList
+  sceVoiceChatRequestSetMemberMute
+  sceVoiceChatRequestSetMemberVolume
+  sdkCrashHandler
+  server used HashAlgorithm %d that was not offered
+  session hash
+  splash_pc
+  tASH
+  taSH
+  teamMemberResults
+  terrain
+  terrain_shadow_no_pom
+  terrain_shadow_pom
+  training_tags
+  uVoronoi_uWindPrev_uClumpColor_uHash
+  u_action_dash
+  washtub
+  water_depth_wetness

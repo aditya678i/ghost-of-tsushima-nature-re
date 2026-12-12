@@ -1,0 +1,75 @@
+  not all freed!
+Amount to sharpen cloud shadows for volfog, which makes crepuscular rays more visible.
+Bamboo
+BambooGame
+BambooStrike1
+BambooStrike2
+BambooStrike3
+BambooStrike4
+BambooStrike5
+BambooStrikeExit
+BambooTracking
+CSprigDynamicSet
+CSprigSet
+CSprigStaticSet
+CompleteBambooGame
+Dec_reeds
+Dec_weed_whiteflower
+EDIT_SPRIG_FILE
+Failed to allocate td->leaf_tree
+Flower
+FlowerSet01
+FlowerSet02
+FlowerSet03
+FlowerSet04
+FlowerSet05
+Flowers
+Flowers_Vibrant
+Forest_Bamboo
+Forest_bamboo
+GHOST_FLOWER_REWARD_OVERRIDE
+GRASS_PARAMETERS
+GRASS_PARAMETERS_DATA
+Grass_Pampas_Deprecated
+Grass_RedFlower
+IngredCoreBamboo
+Izu_bamboo
+Izu_pampas
+Kam_bamboo
+Kam_pampas
+Leaf
+LeafTint
+Leaves
+LotusFlower
+NGPFlowers
+Note that raising this will make crepuscular rays less noticeable.
+Pampas
+RADIAL_BLUR_CENTER
+RADIAL_BLUR_ELLIPSE_XY_RATIO
+RADIAL_BLUR_MAX
+RADIAL_BLUR_MIN_RADIUS
+RADIAL_BLUR_STRENGTH
+SBehaviorTreeData
+SSprigDynamicSetData
+SSprigSetData
+SSprigStaticSetData
+StrawFlowers
+TREE_WIND_PRESET
+TREE_WIND_PRESET_DATA
+Toy_bamboo
+Toy_pampas
+Toy_white_flower
+a value greater than zero will cause crepuscular rays to extend all the way to the sun.
+beta.sprig
+common_sound.sprig
+downloaded.sprig
+freed   
+game.sprig
+game_e3.sprig
+init_sound.sprig
+legends_mode_sound.sprig
+m_lm_training.sprig
+not all freed
+pulse.sprig
+single_player_sound.sprig
+trying to free an already freed arena block: %p, size %zu

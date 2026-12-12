@@ -1,0 +1,9 @@
+Total RTTI: 106, Environment/Render matches: 8
+  .?AVGamepadWindowsInput@Input@nx@@
+  .?AVINxFfx@nx@@
+  .?AVINxGameWindow@nx@@
+  .?AVNxFfxImpl@nx@@
+  .?AVNxGameWindowImpl@nx@@
+  .?AVRuntimeClassBase@Details@WRL@Microsoft@@
+  .?AVbad_array_new_length@stdext@@
+  .?AVruntime_error@std@@

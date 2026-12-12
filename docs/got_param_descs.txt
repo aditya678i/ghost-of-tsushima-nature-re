@@ -1,0 +1,187 @@
+LOD_IGNORE_PC
+Fixed exposure value
+Exposure adaptation bias
+Enables automatic exposure adaptation
+Exposure adaptation speed
+Scales the directional light.
+Ambient light scale
+Adjusts the brightness of the sky (including clouds and volfog). Note that this affects spec probes but not SH.
+Amount of scattering in log units.
+-10 means no haze at all;
+0 means very light haze;
+10 means relatively heavy haze.
+Mie scattering phase (-1 to 1).
+Positive values correspond to forward scattering, negative values to backward scattering.
+This also affects the Mie scattering in the sky.
+Scales intensity of sun/moonlight for volfog.
+Scales intensity of local lights for volfog (0 disables and improves performance).
+Scales intensity of ambient light for volfog.
+Mie albedo.
+The z value at which the sigmoid height fog transition starts.
+The height of the sigmoid height fog transition.
+The density scale of the sigmoid height fog above the transition. Use with caution since
+a value greater than zero will cause crepuscular rays to extend all the way to the sun.
+The density scale of the sigmoid height fog below the transition.
+The density scale of the exponential height fog.
+Controls the rate of the exponential height fog falloff with z (cm units).
+Rayleigh scattering color. The default value is taken from the literature and probably shouldn't be changed very much.
+This only affects Rayleigh scattering for volfog (not the sky).
+Rayleigh scattering strength.
+Desaturation applied to atmospheric light used to light volfog and clouds. Also affects volfog and cloud Rayleigh scattering, if greater than VolFogRayleighScatterDesat.
+Mie scattering strength.
+Fraction of the frame over which to blur.
+Log-scale bloom threshold. A value of 0 sets the threshold at 1.0 (exposure relative).
+Negative values lower the bloom threshold; positive values increase it.
+Log-scale bloom threshold for sky. A value of 0 sets the threshold at 1.0 (exposure relative).
+Negative values lower the bloom threshold; positive values increase it.
+Log-scale smoothing factor for bright-pass transition. Can be negative.
+Log-scale smoothing factor for sky bright-pass transition. Can be negative.
+Wetness value for static objects
+Wetness multiplier for walls and dynamic objects
+Minimum exposure value for automatic exposure adaptation, relative to sky
+Maximum exposure value for automatic exposure adaptation, relative to sky
+Ambient specular light scale. Cumulative with AmbientLight.
+Histogram lower bound for determinining luminance highlights
+Histogram upper bound for determinining luminance highlights
+Strength of luminance filter, which reduces the weight of bright pixels to reduce flickering.
+Lower limit on fraction of directional light that penetrates clouds.
+Brightness of sunlight in lux.
+Brightness of moonlight in lux.
+Biases scene exposure value for Purkinje calculation. Negative values make Purkinje effect
+more noticeable at higher (brighter) exposure values, while positive values suppress it.
+Scales the strength of the Purkinje effect output.
+Shadow contrast.
+Highlight contrast in SDR mode.
+Sets the midpoint between shadows and highlights.
+Values greater than 1 boost detail contrast; values less than 1 decrease it.
+Limits the maximum strength of the Purkinje effect by clamping the scene exposure
+to the specified value for the purposes of the Purkinje calculations.
+Log-scale maximum exposed luminance value for highlights (exposure will be reduced if highlights exceed this)
+Direction the wind is blowing.
+Base speed of the wind direction
+How quickly the gust map changes
+The maximum strength of the wind when gusting, as a multiplier on WindSpeed
+How quickly the gusts move over the landscape, as a multiplier on WindSpeed
+The frequency of gusts in the gust map
+The size of the gust map in centimeters
+The size of the high frequency gust map
+How quickly the high frequency gusts move over the landscape, as a multiplier on WindSpeed
+Moon angular diameter in degrees. The real moon has a diameter of about 0.53 degrees.
+Sets the color of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+Modifies the hue of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+Modifies the saturation of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+Modifies the value of the moon directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+Sets color of sun directional light. Use with caution -- this doesn't affect the sky, volfog, or clouds.
+In polycuts, speeds up or slows down cloud animation.
+Sun angular diameter in degrees. The real sun has a diameter of about 0.53 degrees.
+Degree of sky polarization (0-1).
+In polycuts, used to override the initial time stamp used by wind.
+In polycuts, used to override the initial time in the wind map noise patterns.
+In polycuts, used to override the initial placement of the wind map.
+In polycuts, used to override the initial placement of the high freq wind map.
+The distance at which the multiplier for specularity of grassy terrain becomes TerrainGrassSpecNearValue.
+In between TerrainGrassSpecFadeStart and TerrainGrassSpecFadeEnd, the specular value is interpolated.
+This distance will be scaled by LODAdjust so that it can match the distance at which grass is drawn.
+The distance at which the multiplier for specularity of grassy terrain becomes TerrainGrassSpecFarValue.
+In between TerrainGrassSpecFadeStart and TerrainGrassSpecFadeEnd, the specular value is interpolated.
+This distance will be scaled by LODAdjust so that it can match the distance at which grass is drawn.
+Multiplier for the specularity of grassy terrain when it is near to the camera.
+This can be set below 1.0 as an artistic effect to create the illusion of shadow under nearby grass.
+The distance at which this value starts to fall off is set with TerrainGrassSpecFadeStart.
+Multiplier for the specularity of grassy terrain when it is far from the camera.
+This helps maintain a grassy appearance when grass geometry is not drawn due to LOD.
+The distance at which this takes full effect is set with TerrainGrassSpecFadeEnd.
+The Z component of the wind speed value. Only intended for specific effects in polycuts.
+The minimum amount that VolFog can be affected by directional lights.
+i.e. Limits how much cloud shadows can darken VolFog in sunlight.
+Note that raising this will make crepuscular rays less noticeable.
+Controls whether Depth Blur settings apply to the sky.
+In polycuts, used to override the initial time used by procedural sweat.
+Hue shift (in degrees) for Purkinje effect (-180 to 180).
+Saturation shift (in percent) for Purkinje effect (-100 to 100).
+Scalar applied to fixed eye reflection cube map samples.
+Radius of Earth (in km) to use for cloud layer curvature.
+Real Earth radius is about 6370 km.
+Radius of Earth (in km) to use for cloud layer parallax.
+Real Earth radius is about 6370 km.
+Directionality boost for direct ambient light.
+Directionality boost for bounced ambient light.
+Minimum angle from the horizon to the directional light in degrees (up is positive).
+How quickly the directional light intensity decreases as it goes below the horizon.
+Values of 0 or above are valid, with 0 decreasing proportional to light's sky luminance contribution
+at the horizon, and larger values decreasing more quickly.
+Controls the depth scaling of the parallax occlusion mapping on terrain.
+Log-scale intensity of sun flare effect, relative to sun disk brightness.
+Diameter of sun flare effect, as a multiplier of sun disk size.
+Log-scale intensity of moon flare effect, relative to moon disk brightness.
+Diameter of moon flare effect, as a multiplier of moon disk size.
+Tint color for sun flare.
+Tint color for moon flare.
+Wetness multiplier for characters
+Adjusts the brightness of the clouds. Note that this affects spec probes but not SH. Cumulative with SkyBrightness.
+Adjusts the brightness of the vol fog. Note that this affects spec probes but not SH. Cumulative with SkyBrightness.
+Sets the minimum Rayleigh scattering desaturation for the directional light.
+The effective desaturation also depends on the amount of cloud cover and VolFogRayleighDesat.
+Screen coordinates [-1,1] of the center of the radial blur.
+Minimum distance from the center of the radial blur, where blurring begins.
+A value of 1 sets a radius with the height of the screen.
+Controls the width to height ratio of the radial blur ellipse.
+Strength of the radial blur effect.
+Maximum amount of blurring from the radial blur effect.
+Screen coordinates [-1,1] of the center of the radial contrast adjustment.
+Radius over which the radial contrast adjustment is fully applied.
+A value of 1 sets a radius with the height of the screen.
+Size of the falloff area for the radial contrast adjustment.
+Controls softness of radial contrast falloff.
+In mathematical terms, the strength in the falloff area is raised to this power.
+Controls the width to height ratio of the radial contrast ellipse.
+Screen coordinates [-1,1] of the center of the radial brightness adjustment
+Radius over which the radial brightness adjustment is fully applied. 
+A value of 1 sets a radius with the height of the screen.
+Controls the width to height ratio of the radial brightness ellipse.
+Size of the falloff area for the radial brightness adjustment.
+Controls softness of radial brightness falloff.
+In mathematical terms, the strength in the falloff area is raised to this power.
+Amount to adjust brightness by in the radial brightness area.
+Minimum cloud shadow color lift for ambient lighting. Prevents volfog from becoming too dark in shadow.
+Ambient light scale for characters. Cumulative with AmbientLight.
+Ambient specular light scale for characters. Cumulative with AmbientLight, AmbientLightCharacter, and AmbientSpecular.
+Locks the clouds to a specific offset
+How much influence the artistic tweaks have on ambient specular lighting.
+0 = no influence
+1 = full influence
+The maximum strength of the high frequency wind when gusting, as a multiplier on WindSpeed.
+The range overwhich the high frequency gusts increase to give a more noticable look at a distance.
+The amount to scale the high frequency gusts in the distance.
+The rotation in degrees to rotate the gust map.
+Amount to sharpen cloud shadows for volfog, which makes crepuscular rays more visible.
+Amount to scale ambient specular on water by.
+Force depth blur ON, even if DOF is active
+Highlight contrast in HDR mode.
+Peak of cloud noise frequency spectrum, in log units.
+Spread (width) of cloud noise frequency spectrum.
+Lerp value between billowy Worley noise and smoother Perlin noise for coarse noise (low frequencies).
+Lerp value between billowy Worley noise and smoother Perlin noise for fine noise (higher frequencies).
+Enable/disable screen space shadows for directional light.
+Controls the strength of the cloud multiple-scattering approximation.
+Strength multiplier applied to directional screen space shadows on characters.
+Multiplier applied to wind on cloth.
+Color of solar radiation (in space). Affects sky, volfog, clouds, and directional light.
+Color of lunar radiation (in space). Affects sky, volfog, clouds, and directional light.
+Minimum Rayleigh scattering desaturation (ignored if VolFogRayleighDesat is greater). Applies to volfog and cloud scattering.
+Strength of cloud opacity antialiasing.
+Scales the computed average volfog shadow color. The difference between this and VolFogAmbient is that this maintains directional and ambient energy conservation, while VolFogAmbient affects the total energy by independently scaling the ambient light. Note this can only reduce the brightness in shadow; use VolFogCloudShadowLiftMin or VolFogAmbient 
+to brighten.
+Cloud contrast adjustment (below midpoint). Affects Rayleigh light contribution only.
+Cloud contrast adjustment (above midpoint). Affects Rayleigh light contribution only.
+Log-scale midpoint for cloud contrast adjustment. A value of zero corresponds to the average log luminance.
+Log-scale exposure bias for sky pixels.
+Log-scale exposure bias for water pixels.
+Amount by which to reduce exposure changes. A value of 0 means no reduction in exposure adaptation, while a value of 1 completely eliminates exposure changes except those driven by average sky luminance.
+Width of transition between low & high contrast, in log units. If there is a large difference between the low & high contrast values, then increasing this will smooth out the transition.
+Light elevation angle at which horizon occlusion is 100%. Affects volfog and clouds.
+Light elevation angle at which horizon occlusion is 0%. Affects volfog and clouds.
+Controls the earth radius for the purposes of horizon occlusion. Affects volfog and clouds.
+Light elevation angle at which horizon occlusion is 100%. Affects sky and clouds.
+Light elevation angle at which horizon occlusion is 0%. Affects sky and clouds.
+Cloud and haze particle Mie strength. (Rayleigh strength comes from VolFog settings; note that only the relative strength matters for clouds and

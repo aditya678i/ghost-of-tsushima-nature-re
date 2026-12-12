@@ -1,0 +1,9 @@
+*.exe
+*.psarc
+*.pso
+*.dll
+*.pdb
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
